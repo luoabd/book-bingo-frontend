@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { config } from "./Constants";
 
 function Export({ metaData, boardFile }) {
   const [isLoading, setIsLoading] = useState(false);
