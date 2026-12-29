@@ -23,14 +23,8 @@ const IconOption = (props) => (
 );
 
 function GameSearch({ id, metaData, stateChanger, returnCover }) {
-  const [inputValue, setValue] = useState("");
   const [selectedValue, setSelectedValue] = useState(null);
   const URL = config.url;
-
-  // handle input change event
-  const handleInputChange = (value) => {
-    setValue(value);
-  };
 
   // handle selection
   const handleChange = async (value) => {
@@ -77,7 +71,6 @@ function GameSearch({ id, metaData, stateChanger, returnCover }) {
         getOptionLabel={(e) => e.title}
         getOptionValue={(e) => e.id}
         loadOptions={loadOptions}
-        onInputChange={handleInputChange}
         onChange={handleChange}
       />
     </div>

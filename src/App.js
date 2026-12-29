@@ -1,7 +1,6 @@
 import React from "react";
 import "./App.css";
 import { HashRouter, Routes, Route } from "react-router-dom";
-import Bongo24 from "./pages/Bongo24";
 import FullyBooked26 from "./pages/FullyBooked26";
 import RFantasy from "./pages/RFantasy";
 import Home from "./pages/Home";
