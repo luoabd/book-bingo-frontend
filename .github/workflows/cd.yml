@@ -19,6 +19,8 @@ jobs:
     env:
       # Current production API URL. Override by defining a REACT_APP_PROD_URL repository variable.
       REACT_APP_PROD_URL: ${{ vars.REACT_APP_PROD_URL || 'https://api.luoabd.nl' }}
+      REACT_APP_UMAMI_URL: ${{ vars.REACT_APP_UMAMI_URL }}
+      REACT_APP_UMAMI_ID: ${{ vars.REACT_APP_UMAMI_ID }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
